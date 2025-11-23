@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+Sitemap: https://ghconciergerie.fr/sitemap.xml
+
+# Crawl delay for respectful crawling
+Crawl-delay: 1

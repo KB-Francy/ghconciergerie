@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Goo-Home Conciergerie",
+  "image": "https://ghconciergerie.fr/logo-goohome.png",
+  "description": "Conciergerie professionnelle spécialisée dans la gestion complète de locations meublées à Pontault-Combault",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2 rue du Pré des Aulnes",
+    "addressLocality": "Pontault-Combault",
+    "postalCode": "77340",
+    "addressCountry": "FR"
+  },
+  "telephone": "+33756876279",
+  "email": "ghconciergerie01@gmail.com",
+  "url": "https://ghconciergerie.fr",
+  "sameAs": [
+    "https://www.facebook.com/ghconciergerie",
+    "https://www.instagram.com/ghconciergerie"
+  ],
+  "priceRange": "$$",
+  "areaServed": [
+    "Pontault-Combault",
+    "Marne-la-Vallée",
+    "Val d'Europe",
+    "Torcy",
+    "Roissy-en-Brie",
+    "Champs-sur-Marne",
+    "Émerainville",
+    "Seine-et-Marne"
+  ],
+  "serviceType": [
+    "Gestion de locations meublées",
+    "Ménage professionnel",
+    "Blanchisserie",
+    "Maintenance",
+    "Conciergerie"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "ratingCount": "3"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Jean Martin"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "Goo-Home a transformé la gestion de mon appartement. Taux d'occupation à 95% et aucun souci ! Je recommande vivement leur professionnalisme."
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Sophie Bernard"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "Service impeccable ! La transparence financière et le reporting mensuel me permettent de suivre facilement mes revenus locatifs."
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Pierre Dubois"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "L'équipe est très réactive. Mon logement est toujours impeccable et mes voyageurs sont ravis. Formule Premium au top !"
+    }
+  ]
+}
